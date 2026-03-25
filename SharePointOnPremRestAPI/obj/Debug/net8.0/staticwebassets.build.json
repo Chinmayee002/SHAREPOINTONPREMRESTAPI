@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "vRyvWvFuhIiMP5n4cHNekDe8XeXa9AELcjrwf9qJz1A=",
+  "Source": "SharePointOnPremRestAPI",
+  "BasePath": "_content/SharePointOnPremRestAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
